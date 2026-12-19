@@ -5,9 +5,17 @@ Smart meter monitoring and data-quality web app.
 > fictional sample data (no live utility feed).
 
 ## What It Does
-- **Dashboard:** KPIs and Chart.js charts
+Simulates how utility IT support teams monitor
+smart electricity meters, catch communication
+dropouts (Non-Comm and Never-Comm), validate
+reading batches for bad or duplicate rows,
+manage incidents without alert spam, and export
+health reports.
+
+## Components
+- **Dashboard:** Live KPIs and Chart.js charts
 - **Meters:** Search, filter, add, inspect logs
-- **CSV Upload:** Validates batches and lists errors
+- **CSV Upload:** Batch validation and error lists
 - **Comms:** Threshold-based status rules
 - **Alerts:** Severity, workflow, deduplication
 - **Reports:** Availability and CSV exports
