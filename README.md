@@ -12,6 +12,13 @@ reading batches for bad or duplicate rows,
 manage incidents without alert spam, and export
 health reports.
 
+## Screenshots
+
+### Dashboard
+![WATTINFO Dashboard](dashboard.png)
+### Reports
+![Wattinfo reports](Reports.png)
+
 ## Components
 - **Dashboard:** Live KPIs and Chart.js charts
 - **Meters:** Search, filter, add, inspect logs
